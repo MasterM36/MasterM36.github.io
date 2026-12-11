@@ -27,7 +27,7 @@
 
 ## تواصل معي
 * **البريد الإلكتروني:** dr.mustafa.albd@gmail.com
-* ** LinkedIn:** * (https://www.linkedin.com/in/mustafa-abdallah-972805393](https://www.linkedin.com/in/mustafa-abdallah-972805393 )  *
+* ** LinkedIn:** * (https://www.linkedin.com/in/mustafa-abdallah-972805393] *
 
 ---
 *© جميع الحقوق محفوظة - مصطفى.*
